@@ -1,0 +1,35 @@
+.game p{
+    cursor: pointer;  
+    font-size: 100px;
+    letter-spacing: 0.4em;
+    line-height: 0%;
+    text-align: center;
+    color: #cc2277;
+    font-family: "Luckiest Guy", cursive;
+}
+.title {
+    text-align: center;
+    color: #ffffff;
+    font-family: "Luckiest Guy", cursive;
+    font-size: 50px;
+    letter-spacing: 0.1em;
+    line-height: 0%;
+
+}
+.game span:hover, 
+.game span:focus{
+    color: #390a84;
+}
+.game span:active{
+    color: #ffea00;
+    text-shadow: 0 0 10px #fff8a6;
+}
+.footer p {
+    color: #ffffff;
+    background-color: #390a84;
+    font-family: "Luckiest Guy", cursive;
+    font-size: 30px;
+    letter-spacing: 0.1em;
+    line-height: 1.5;
+    text-align: right;
+}
